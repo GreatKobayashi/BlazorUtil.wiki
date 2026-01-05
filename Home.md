@@ -1,2 +1,2 @@
 ## Component Link
-[[ScrollInput|ScrollInput]]
+* [[ScrollInput|ScrollInput]]
