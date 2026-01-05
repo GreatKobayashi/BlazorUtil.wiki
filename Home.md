@@ -1,2 +1,2 @@
 ## Component Link
-[[テキスト|WikiPage名]]
+[[ScrollInput|ScrollInput]]
