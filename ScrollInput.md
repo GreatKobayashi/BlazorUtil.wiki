@@ -19,7 +19,7 @@ PC操作の場合はホイール等で選択を変えることになる、、
 
 * オプション
   * SelectedItem
-    * 初期表示時に選択している項目　変更があるとSelectedItemChangedが呼ばれる<br>
+    * 初期表示時に選択している項目　設定なしで一つ目の項目になる　変更があるとSelectedItemChangedが呼ばれる<br>
       bind可能
   * SelectedItemChanged
     * bind用プロパティ<br>
